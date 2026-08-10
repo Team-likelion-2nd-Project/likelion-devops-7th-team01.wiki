@@ -51,6 +51,7 @@
     "name": "자료구조",
     "professor": "김민준",
     "department": "컴퓨터공학과",
+    "credit": 3,
     "capacity": 30,
     "remaining": 5,
     "status": "OPEN",
@@ -64,6 +65,7 @@
     "name": "운영체제",
     "professor": "이서연",
     "department": "컴퓨터공학과",
+    "credit": 3,
     "capacity": 30,
     "remaining": 0,
     "status": "CLOSED",
@@ -82,6 +84,7 @@
 <tr><td>name</td><td>string</td><td>강의명</td></tr>
 <tr><td>professor</td><td>string</td><td>담당 교수명</td></tr>
 <tr><td>department</td><td>string</td><td>개설 학과</td></tr>
+<tr><td>credit</td><td>number</td><td>학점</td></tr>
 <tr><td>capacity</td><td>number</td><td>정원</td></tr>
 <tr><td>remaining</td><td>number</td><td>잔여석</td></tr>
 <tr><td>status</td><td>string</td><td>OPEN | CLOSED (서버가 remaining 기준으로 계산)</td></tr>
@@ -108,6 +111,7 @@
   "name": "자료구조",
   "professor": "김민준",
   "department": "컴퓨터공학과",
+  "credit": 3,
   "capacity": 30,
   "remaining": 5,
   "status": "OPEN",
