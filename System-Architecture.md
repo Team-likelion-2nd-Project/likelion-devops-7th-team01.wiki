@@ -94,6 +94,8 @@ HPA는 점진적으로 증가하는 트래픽에는 매우 안정적으로 대�
 
 ## 상세 설계 문서
 
-- Backend & DB Design (작성 예정) — 동시성 제어, DB 스키마, 트러블슈팅
-- Frontend & Auth Design (작성 예정) — 프론트 구조, Cognito 인증 흐름
-- Terraform 설계 문서 (작성 예정) — 인프라 코드 구조 및 설계 근거
+- [API Specification](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team01/wiki/API-Specification) — API 엔드포인트 명세
+- [Backend & DB Design](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team01/wiki/Backend-&-DB-Design) — 동시성 제어, DB 스키마, 트러블슈팅
+- [Frontend & Auth Design](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team01/wiki/Frontend-&-Auth-Design) — 프론트 구조, Cognito 인증 흐름
+- [UI Screens](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team01/wiki/UI-Screens) — 주요 화면 스크린샷
+- [Terraform Design](https://github.com/Team-likelion-2nd-Project/likelion-devops-7th-team01/wiki/Terraform-Design) — 인프라 코드 구조 및 설계 근거
