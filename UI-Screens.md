@@ -3,7 +3,7 @@
 상단 네비게이션(NavTabs): **강의목록 · 내 신청목록 · 시간표** + 사용자명/로그아웃
 
 ## 1. 회원가입 — /signup (SignupPage)
-![alt](C:\Users\User\Desktop\자바보충\프로젝트2\Wiki capture\signup-verify.png)
+[alt](C:\Users\User\Desktop\자바보충\프로젝트2\Wiki capture\signup-verify.png)
 2단계 플로우.
 - **1단계 (가입 정보)**: 이메일, 이름, 학번, 비밀번호, 비밀번호 확인 → "인증 코드 받기" (비밀번호: 영문 소문자+숫자 포함 8자 이상)
 - **2단계 (인증 코드)**: 이메일로 받은 6자리 코드 입력 → "가입 완료" · "다시 보내기"
