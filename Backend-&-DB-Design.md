@@ -63,7 +63,7 @@ course (1) ──< enrollment (N)
 - Datasource: `jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:backend}`
   - **로컬 DB명 `backend` / 배포 RDS는 `course_registration`** → 환경변수로 주입 (이 불일치가 초기 기동 실패의 원인이었음)
   - user `${DB_USER:backend}`, password `${DB_PASSWORD}`
-- HikariCP: `maximum-pool-size: 5`, `minimum-idle: 2`, `connection-timeout: 3000ms` (RDS `db.t4g.micro` 스펙 고려한 보수적 설정)
+- HikariCP: maximum-pool-size: 15, minimum-idle: 15, connection-timeout: 15000ms(초기값 5/2/3000ms에서 300명 부하테스트 중 커넥션 풀 고갈 확인 후 재조정)
 - Redis: `${REDIS_HOST:localhost}:${REDIS_PORT:6379}`
 - Security JWT: Cognito User Pool `ap-northeast-3_81iUULHdX` (`jwk-set-uri`로 서명 검증)
 
