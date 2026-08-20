@@ -43,8 +43,9 @@
 목록 및 수강취소
 
 <br>
-***
 
+***
+<br>
 
 ## 5. 시간표 — /timetable (TimetablePage)
 <img width="1310" height="984" alt="timetable" src="https://github.com/user-attachments/assets/7a28be36-69d2-4bb1-b8d2-e25bdcbf38ec" />
