@@ -46,7 +46,7 @@
 ## 5. 시간표 — /timetable (TimetablePage)
 <img width="1310" height="984" alt="timetable" src="https://github.com/user-attachments/assets/7a28be36-69d2-4bb1-b8d2-e25bdcbf38ec" />
 
-- **요일(월~금) × 교시(09~17시) 그리드**
+- **요일(월-금) × 교시(09-17시) 그리드**
 - 신청 강의 자동 배치 + 강의별 색상, 카드에 강의명/교수/시간
 - 상단 요약: **총 과목 수 · 총 학점**
 - 카드 호버 시 **수강취소(✕)** 버튼
