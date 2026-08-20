@@ -9,9 +9,9 @@
 - **1단계 (가입 정보)**: 이메일, 이름, 학번, 비밀번호, 비밀번호 확인 → "인증 코드 받기" (비밀번호: 영문 소문자+숫자 포함 8자 이상)
 - **2단계 (인증 코드)**: 이메일로 받은 6자리 코드 입력 → "가입 완료" · "다시 보내기"
 
-
+<br>
 ***
-
+<br>
 
 ## 2. 로그인 — /login (LoginPage)
 <img width="1313" height="985" alt="login" src="https://github.com/user-attachments/assets/66359c1a-5589-4f35-a7e5-0c9675ce43cc" />
