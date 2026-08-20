@@ -10,6 +10,7 @@
 - **2단계 (인증 코드)**: 이메일로 받은 6자리 코드 입력 → "가입 완료" · "다시 보내기"
 
 <br>
+
 ***
 <br>
 
@@ -19,9 +20,10 @@
 - 이메일 / 비밀번호, "비밀번호 찾기", "회원가입" 링크
 - 에러 구분: 미인증 / 비번오류 / 미가입
 
+<br>
 
 ***
-
+<br>
 
 ## 3. 강의목록 — /courses (CoursesPage)
 <img width="1294" height="987" alt="courses" src="https://github.com/user-attachments/assets/2a3b34c1-f09e-46fe-852b-533c89ff03f3" />
@@ -30,16 +32,17 @@
 - **표**: 과목코드 · 강의명 · 교수 · 학과 · 학점 · 시간 · 정원 + "신청" 버튼
 - **정원 상태**: 잔여 표시(예: 5/30), 마감 시 "정원 마감" + 버튼 비활성
 
+<br>
 
 ***
-
+<br>
 
 ## 4. 내 신청목록 — /my-enrollments (MyEnrollmentsPage)
 <img width="1310" height="983" alt="my-enrollments" src="https://github.com/user-attachments/assets/0557c193-fac2-4f63-a638-d0b49ffe413f" />
 - 신청한 강의 
 목록 및 수강취소
 
-
+<br>
 ***
 
 
