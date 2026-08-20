@@ -10,6 +10,8 @@
 - **2단계 (인증 코드)**: 이메일로 받은 6자리 코드 입력 → "가입 완료" · "다시 보내기"
 
 
+***
+
 
 ## 2. 로그인 — /login (LoginPage)
 <img width="1313" height="985" alt="login" src="https://github.com/user-attachments/assets/66359c1a-5589-4f35-a7e5-0c9675ce43cc" />
@@ -17,6 +19,8 @@
 - 이메일 / 비밀번호, "비밀번호 찾기", "회원가입" 링크
 - 에러 구분: 미인증 / 비번오류 / 미가입
 
+
+***
 
 
 ## 3. 강의목록 — /courses (CoursesPage)
@@ -27,12 +31,16 @@
 - **정원 상태**: 잔여 표시(예: 5/30), 마감 시 "정원 마감" + 버튼 비활성
 
 
+***
+
 
 ## 4. 내 신청목록 — /my-enrollments (MyEnrollmentsPage)
 <img width="1310" height="983" alt="my-enrollments" src="https://github.com/user-attachments/assets/0557c193-fac2-4f63-a638-d0b49ffe413f" />
 - 신청한 강의 
 목록 및 수강취소
 
+
+***
 
 
 ## 5. 시간표 — /timetable (TimetablePage)
